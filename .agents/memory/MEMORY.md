@@ -1,0 +1,2 @@
+- [PropOS CRM stack decisions](propos-stack.md) — key constraints: customFetch returns parsed body (use apiFetch for raw Response); notification schema uses titleEn/bodyEn columns; permissions fallback to DEFAULT_ROLE_PERMISSIONS
+- [Mobile auth pattern](mobile-auth.md) — Expo mobile uses AsyncStorage for JWT, setBaseUrl called outside components in _layout.tsx; AuthContext does cookie+bearer header for /auth/me
